@@ -18,7 +18,7 @@ This project applies **data science techniques** and **business intelligence too
 ![Dashboard Screenshot](https://github.com/eyanaouel/MarketingDecisionSegmentation/blob/fa61e018d5ad61269f7e89a9ef202192b1243173/Screenshot%202025-09-28%20174444.png)  
 ![Dashboard Screenshot](https://github.com/eyanaouel/MarketingDecisionSegmentation/blob/fa61e018d5ad61269f7e89a9ef202192b1243173/Screenshot%202025-09-28%20174427.png) 
 
-## 🛠️ Tech Stack  
+##  Tech Stack  
 - **Python (Jupyter Notebook)** → Data preprocessing, feature engineering, KPI definition  
 - **Power BI** → Interactive dashboards and segmentation visualizations  
 - **Libraries**: Pandas, NumPy, Matplotlib, Seaborn  
